@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<!-- Marcus Hook Pharmacy 2027 marketing calendar. To change a month, search this file for: EDIT THE CALENDAR HERE -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcus Hook Pharmacy · 2027 Marketing Calendar</title>
+<meta name="description" content="Marcus Hook Pharmacy's 2027 marketing calendar: one campaign a month.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FAF7F0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#FAF7F0;--paper:#FFFDF8;--ink:#1E3A33;--ink2:#4A5E57;--gold:#B08D57;--gold-ink:#7A5C2B;--brand:#1F4D7E;--line:#E6DECD;
+  --winter:#E6ECF1;--spring:#E8EEE3;--summer:#F5ECDC;--fall:#F4E4DA;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+html.lock{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1560px;margin:0 auto;padding-left:clamp(16px,3vw,40px);padding-right:clamp(16px,3vw,40px)}
+.muted{color:var(--ink2)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+
+/* header */
+.top{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px 24px;padding-top:14px;padding-bottom:14px;border-bottom:1px solid var(--gold)}
+.logo{display:block;height:58px;width:auto}
+.logo:not([src]){visibility:hidden}
+h1{margin:0;font:600 clamp(30px,2.8vw,40px)/1.05 var(--serif);letter-spacing:.2px}
+.sub{margin:4px 0 0;color:var(--ink2)}
+.actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 10px;max-width:480px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:9px 18px;border:1px solid var(--ink);border-radius:6px;background:transparent;font-size:17px;font-weight:600;line-height:1.2;cursor:pointer}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{box-shadow:0 4px 14px rgba(30,58,51,.16)}
+.btn svg,.startnow svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.startnow{flex:1 0 100%;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:40px;padding:6px 14px;border:1px solid var(--gold);border-radius:6px;background:var(--paper);font-size:16px;line-height:1.3;text-align:left;cursor:pointer}
+.startnow .k{font-weight:600;color:var(--gold-ink)}
+.startnow .t{font-weight:600}
+.startnow svg{width:18px;height:18px;color:var(--gold-ink)}
+.startnow:hover{box-shadow:0 4px 14px rgba(30,58,51,.14)}
+.print-start{display:none}
+
+/* year at a glance */
+.year{padding:16px 0 22px}
+.grid{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr}
+.grid li{display:flex}
+.card{position:relative;display:flex;flex-direction:column;gap:6px;width:100%;padding:14px 16px;border:1px solid rgba(30,58,51,.13);border-radius:6px;background:var(--tint);text-align:left;cursor:pointer;transition:box-shadow .2s ease,transform .2s ease}
+.card:hover{box-shadow:0 8px 22px rgba(30,58,51,.13);transform:translateY(-1px)}
+.winter{--tint:var(--winter)}.spring{--tint:var(--spring)}.summer{--tint:var(--summer)}.fall{--tint:var(--fall)}
+.c-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.c-month{font:600 clamp(28px,3.4vh,36px)/1 var(--serif)}
+.ic{flex:none;width:26px;height:26px;fill:none;stroke:var(--gold-ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.c-theme{font:600 clamp(21px,2.9vh,28px)/1.12 var(--serif)}
+.c-push{font-weight:500;line-height:1.3}
+.c-date{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;margin-top:auto;padding-top:2px;font-size:15px;line-height:1.3;color:var(--gold-ink)}
+.tbc{font-size:14px;font-style:italic}
+.star{flex:none;width:15px;height:15px;fill:var(--gold)}
+.c-tags,.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{padding:5px 9px;border:1px solid currentColor;border-radius:999px;background:rgba(255,253,248,.72);font:600 14px/1 var(--sans);white-space:nowrap}
+.tag.rx{color:var(--ink)}.tag.fs{color:var(--gold-ink)}.tag.vx{color:var(--brand)}
+.card.marked{outline:2px solid var(--gold);outline-offset:3px}
+.c-mark{position:absolute;top:-11px;right:12px;padding:2px 9px;border:1px solid var(--gold);border-radius:999px;background:var(--bg);font:600 14px/1.2 var(--sans);color:var(--gold-ink)}
+@media (min-width:1100px) and (min-height:600px){.grid{min-height:min(calc(100svh - var(--head,124px) - 38px),720px)}}
+@media (min-width:1100px) and (max-height:860px){
+  .top{padding-top:10px;padding-bottom:10px}
+  .logo{height:50px}
+  h1{font-size:32px}
+  .btn{min-height:42px;padding:8px 16px}
+  .actions{gap:6px 10px}
+  .startnow{min-height:36px;padding:5px 12px}
+  .year{padding:14px 0 10px}
+  .grid{gap:11px}
+  .card{gap:3px;padding:10px 14px}
+  .tag{padding:4px 8px}
+}
+@media (max-width:1099px){
+  .top{grid-template-columns:auto minmax(0,1fr)}
+  .actions{grid-column:1/-1;justify-content:flex-start;max-width:none}
+  .startnow{flex:0 1 auto}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:599px){
+  .top{grid-template-columns:minmax(0,1fr);gap:12px}
+  .logo{height:52px}
+  .actions .btn,.startnow{flex:1 0 100%}
+  .grid{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}
+}
+@media (pointer:coarse){.startnow{min-height:46px}}
+
+/* sections below the year */
+.sec-title{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 28px;padding-top:24px;border-top:1px solid var(--gold)}
+h2{margin:0;font:600 clamp(30px,3vw,38px)/1.1 var(--serif)}
+.note{margin:0;max-width:66ch;color:var(--ink2)}
+.dgrid{margin-top:16px;columns:3 320px;column-gap:44px}
+.dm{break-inside:avoid;margin:0 0 24px}
+.dm h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:0 0 6px;font:600 27px/1.1 var(--serif)}
+.dm h3 span{font:500 16px/1.3 var(--sans);color:var(--ink2)}
+.dl{list-style:none;margin:0;padding:0}
+.dl li{padding:9px 0;border-top:1px solid var(--line)}
+.dl .dd{display:block;font-size:16px;font-weight:600}
+.dl .dn{display:block}
+.dl .ds{display:block;font-size:15px;line-height:1.4;color:var(--ink2)}
+.flag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;font:600 14px/1.4 var(--sans);vertical-align:2px}
+.flag.must{border:1px solid var(--gold);color:var(--gold-ink)}
+.flag.tbc{padding:0;font-weight:500;font-style:italic;color:var(--gold-ink)}
+.flag.sug{border:1px dashed var(--ink2);color:var(--ink2)}
+.howto{margin-top:12px}
+.howto ol{list-style:none;counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:18px 0 0;padding:0}
+.howto li{counter-increment:s;padding:16px 18px;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+.howto li::before{content:counter(s);display:block;margin-bottom:6px;font:600 34px/1 var(--serif);color:var(--gold-ink)}
+footer{margin-top:36px;padding:18px 0 40px;border-top:1px solid var(--gold);font-size:14px;color:var(--ink2)}
+
+/* month detail panel */
+#dlg{position:fixed;inset:0 0 0 auto;margin:0;width:min(620px,100vw);max-width:100vw;height:100%;max-height:100%;padding:0;border:0;border-left:1px solid var(--gold);background:var(--bg);color:var(--ink);box-shadow:-18px 0 50px rgba(20,40,34,.18)}
+#dlg[open]{display:flex;flex-direction:column;animation:slide .22s ease-out}
+#dlg::backdrop{background:rgba(20,40,34,.35)}
+@keyframes slide{from{transform:translateX(26px);opacity:.6}to{transform:none;opacity:1}}
+.d-head{display:flex;align-items:flex-start;gap:14px;padding:18px 20px 16px 24px;background:var(--tint);border-bottom:1px solid rgba(30,58,51,.12)}
+.d-head .grow{flex:1;min-width:0}
+.d-kicker{margin:0;font-size:15px;font-weight:600;color:var(--gold-ink)}
+.d-month{margin:3px 0 0;font:600 36px/1 var(--serif)}
+.d-title{margin:6px 0 10px;font:600 28px/1.12 var(--serif)}
+.x{flex:none;width:46px;height:46px;border:1px solid rgba(30,58,51,.25);border-radius:6px;background:var(--paper);font-size:28px;line-height:1;cursor:pointer}
+.d-body{flex:1;overflow:auto;padding:4px 24px 24px;overscroll-behavior:contain}
+.d-sec{padding:16px 0;border-top:1px solid var(--line)}
+.d-sec:first-child{border-top:0}
+.d-sec h3{margin:0 0 6px;font:600 15px/1.3 var(--sans);color:var(--gold-ink)}
+.d-sec h3 .opt{font-weight:500;font-style:italic}
+.d-sec p{margin:0}
+.d-sec .who{margin-top:8px;color:var(--ink2)}
+.quote{margin:0;padding-left:14px;border-left:2px solid var(--gold);font:500 italic 26px/1.25 var(--serif)}
+.copy{min-height:44px;margin-top:12px;padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:transparent;font-size:16px;font-weight:600;cursor:pointer}
+.swap{margin-top:10px;padding:14px 16px;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+.d-sec .s-theme{margin-bottom:4px;font:600 23px/1.15 var(--serif)}
+details{margin-top:6px}
+summary{display:flex;align-items:center;min-height:44px;font-weight:600;color:var(--brand);cursor:pointer}
+.plan{margin:0}
+.plan dt{margin-top:10px;font-size:14px;font-weight:600;color:var(--gold-ink)}
+.plan dd{margin:2px 0 0}
+.d-sec .swap-note{margin-top:12px;color:var(--ink2)}
+.d-foot{display:flex;justify-content:space-between;gap:10px;padding:12px 24px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--bg)}
+.d-foot .btn{font-size:16px}
+@media (max-width:599px){
+  #dlg{width:100vw;border-left:0}
+  .d-head{padding:14px 14px 14px 18px}
+  .d-body{padding:4px 18px 20px}
+  .d-foot{padding-left:18px;padding-right:18px}
+}
+.toast{position:fixed;left:50%;bottom:20px;z-index:10;width:max-content;max-width:min(560px,calc(100vw - 32px));padding:14px 18px;border-radius:6px;background:var(--ink);color:var(--paper);font-size:16px;line-height:1.45;box-shadow:0 10px 30px rgba(20,40,34,.25);transform:translateX(-50%)}
+.toast:empty{display:none}
+.print-only{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* print: page 1 is the year, then two months a page, then every date */
+@media print{
+  @page{size:letter landscape;margin:.35in}
+  html,body{background:#fff}
+  body{font-size:10.5pt;line-height:1.32}
+  .actions,#dlg,.toast,.c-mark{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .top{grid-template-columns:auto minmax(0,1fr);gap:4pt 18pt;padding:0 0 6pt}
+  .logo{height:.5in}
+  h1{font-size:24pt}
+  .sub{font-size:11pt}
+  .print-start{display:block;grid-column:1/-1;margin:0;font-size:10.5pt}
+  .print-start b{color:var(--gold-ink)}
+  .year{padding:8pt 0 0;break-after:page}
+  .grid{min-height:0!important;height:6.45in;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:7pt}
+  .card{gap:3pt;padding:7pt 9pt;box-shadow:none!important;transform:none!important;outline:none!important;break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .c-month{font-size:18pt}.ic{width:16pt;height:16pt}.c-theme{font-size:14pt}.c-push{font-size:10.5pt}.c-date{font-size:10.5pt;padding-top:0}.tbc{font-size:10.5pt}
+  .tag{padding:2pt 6pt;font-size:10.5pt}
+  .print-only{display:block}
+  .pd-page{display:grid;grid-template-columns:1fr 1fr;gap:.3in;break-after:page;break-inside:avoid}
+  .pd{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pd-h{margin-bottom:5pt;padding:5pt 9pt;border-radius:4pt;background:var(--tint)}
+  .pd-k{margin:0;font-size:10.5pt;font-weight:600;color:var(--gold-ink)}
+  .pd-h h2{margin:0 0 3pt;font-size:18pt}
+  .pd p{margin:0 0 3.5pt}
+  .pd b{color:var(--gold-ink)}
+  .pd .pd-line{font:italic 600 12.5pt/1.25 var(--serif)}
+  .pd ul{margin:0 0 3.5pt;padding-left:12pt}
+  .sec-title{padding-top:0;border-top:0}
+  h2{font-size:20pt}
+  .note{font-size:10.5pt}
+  .dgrid{columns:3;column-gap:.3in;margin-top:6pt}
+  .dm{margin-bottom:3pt}
+  .dm h3{margin-bottom:2pt;font-size:13pt}
+  .dm h3 span,.dl .dd,.flag{font-size:10.5pt}
+  .dl .ds{display:none}
+  .dl li{padding:.5pt 0;border-top:0}
+  .dl .dd{display:inline;margin-right:4pt}
+  .dl .dn{display:inline}
+  .flag{padding:0 4pt;vertical-align:0}
+  .howto{margin-top:4pt;break-inside:avoid}
+  .howto .sec-title{padding-top:4pt;border-top:1px solid var(--gold)}
+  .howto ol{grid-template-columns:repeat(5,1fr);gap:7pt;margin-top:4pt}
+  .howto li{padding:6pt 8pt}
+  .howto li::before{margin-bottom:2pt;font-size:16pt}
+  footer{margin-top:4pt;padding:3pt 0 0;break-before:avoid}
+}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <img class="logo" id="logo" alt="Marcus Hook Pharmacy" width="530" height="170">
+  <div class="titles">
+    <h1>2027 Marketing Calendar</h1>
+    <p class="sub">One campaign a month to keep us in front of our patients.</p>
+  </div>
+  <div class="actions">
+    <button type="button" class="btn primary" id="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>Add these dates to my phone</button>
+    <button type="button" class="btn" id="print"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3.5h10V9M7 17.5H5a1.5 1.5 0 0 1-1.5-1.5v-5A1.5 1.5 0 0 1 5 9.5h14a1.5 1.5 0 0 1 1.5 1.5v5a1.5 1.5 0 0 1-1.5 1.5h-2"/><path d="M7 14h10v6.5H7z"/></svg>Print</button>
+    <button type="button" class="startnow" id="startNow" aria-haspopup="dialog" hidden><span><span class="k" id="startKicker">Start now, before January:</span> <span class="t">Whooping cough shots</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <p class="print-start" id="printStart" hidden></p>
+</header>
+
+<main class="wrap">
+  <section class="year" aria-labelledby="yearTitle">
+    <h2 id="yearTitle" class="vh">The year at a glance</h2>
+    <ol class="grid" id="grid"></ol>
+  </section>
+
+  <div class="print-only" id="printDetails"></div>
+
+  <section class="dates" id="dates" aria-labelledby="datesTitle">
+    <div class="sec-title">
+      <h2 id="datesTitle">Every 2027 date</h2>
+      <p class="note">Checked in December 2026 against the group that sets each date. "To confirm" means that group hasn't posted its 2027 date yet. Must-have marks the five dates that stay no matter what.</p>
+    </div>
+    <div class="dgrid" id="dateList"></div>
+  </section>
+
+  <section class="howto" aria-labelledby="howTitle">
+    <div class="sec-title"><h2 id="howTitle">How to use this calendar</h2></div>
+    <ol id="howto"></ol>
+  </section>
+
+  <footer>Prepared by Lucas Lawson.</footer>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <div class="d-head">
+    <div class="grow">
+      <p class="d-kicker" id="dlgKicker"></p>
+      <p class="d-month" id="dlgMonth"></p>
+      <h2 class="d-title" id="dlgTitle"></h2>
+      <div class="tags" id="dlgTags"></div>
+    </div>
+    <button type="button" class="x" id="close" aria-label="Close">&times;</button>
+  </div>
+  <div class="d-body" id="dlgBody"></div>
+  <div class="d-foot">
+    <button type="button" class="btn" id="prev"></button>
+    <button type="button" class="btn" id="next"></button>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="wrap">Turn on JavaScript to see the calendar.</p></noscript>
+
+<script>
+{
+// ====== EDIT THE CALENDAR HERE ======
+// One object per month. Each month has three plans: plans[0] is the main plan, plans[1] and plans[2] are the swaps.
+// To swap a month, change its pick from 0 to 1 or 2 and save. The card, the detail, the date list, print and the phone calendar all follow.
+// Dates: d = the day (YYYY-MM-DD), end = last day of a week-long event, all = runs the whole month,
+// anchor = one of the five must-haves, tbc = still to confirm, suggested = a day picked for the store, not an official one.
+// Dates listed on the month stay no matter which plan is picked. Dates inside a plan show only when that plan is picked.
+// big = the date shown on the card (its short name). Months with a must-have always show the must-have.
+const MONTHS = [
+  {
+    month: "January", season: "winter", icon: "bottle", pick: 0,
+    dates: [
+      { d: "2027-01-01", name: "New Medicare drug plans start", src: "Medicare.gov" },
+      { d: "2027-01-12", name: "National Pharmacist Day", short: "Pharmacist Day", anchor: true, src: "Every Jan 12. NCPA and state health departments mark it." }
+    ],
+    plans: [
+      {
+        theme: "Meet your pharmacist", push: "New plan coverage check", drives: ["Rx", "Front store"],
+        why: "New Medicare drug plans start Jan 1, so coverage and prices change for many seniors. National Pharmacist Day on Jan 12 gives you a reason to say hello.",
+        who: "Seniors on Medicare, and anyone whose plan or meds changed.",
+        counter: "Coverage check at pickup: is each med still covered, and at what price? Offer a med review to anyone on several meds.",
+        front: "Pill organizers by the register. Cold and flu items on the end cap for winter.",
+        campaign: "Meet the pharmacist day, Tue Jan 12: a photo and short hello by the counter, and a coverage check at every pickup.",
+        vendor: "A pill organizer supplier, for a small giveaway with each med review.",
+        line: "Did your Medicare plan change on January 1? We can check your drug coverage with you."
+      },
+      {
+        theme: "Glaucoma and eye care", push: "Eye drop refill check", drives: ["Rx", "Front store"],
+        why: "January is Glaucoma Awareness Month, a good time to check in with patients who use eye drops.",
+        who: "Seniors who use eye drops, or who haven't had an eye exam this year.",
+        counter: "Check eye drop refills, and offer tips on putting drops in.",
+        front: "Eye drops and eye care items on the end cap.",
+        campaign: "Eye drop week: staff ask anyone on eye drops if they need a refill or a tip on putting them in.",
+        vendor: "An eye care brand rep, for a display and samples.",
+        line: "Using eye drops? Want us to check your refills while you're here?",
+        dates: [{ all: true, name: "Glaucoma Awareness Month", short: "Glaucoma Month", src: "Glaucoma Research Foundation" }]
+      },
+      {
+        theme: "Cold and flu care", push: "Cold aisle and flu shots", drives: ["Front store", "Vaccines"],
+        why: "Flu season runs through winter, and it isn't too late for a flu shot.",
+        who: "Seniors, and the family members who shop for them.",
+        counter: "Flu shots for anyone who missed fall. Ask your pharmacist if it's right for you. The pharmacist checks cold medicine against other meds.",
+        front: "Tissues, thermometers, cough drops and cold medicine on the end cap.",
+        campaign: "An 'Ask before you buy' sign on the cold aisle, so patients bring cold medicine to the pharmacist first.",
+        vendor: "A cough and cold brand rep, for a display, and co-op money if they offer it.",
+        line: "Picking up cold medicine? Let the pharmacist check it with your other meds first."
+      }
+    ]
+  },
+  {
+    month: "February", season: "winter", icon: "heart", pick: 0,
+    dates: [
+      { all: true, name: "American Heart Month", short: "Heart Month", src: "National Heart, Lung, and Blood Institute" },
+      { d: "2027-02-05", name: "National Wear Red Day", short: "Wear Red Day", src: "American Heart Association (Go Red for Women)" },
+      { d: "2027-02-14", name: "Valentine's Day: cards and candy up front the week before", short: "Valentine's Day", src: "Every Feb 14" }
+    ],
+    plans: [
+      {
+        theme: "Heart health month", push: "Free blood pressure checks", big: "Wear Red Day", drives: ["Rx", "Front store"],
+        why: "February is American Heart Month, a natural time to check in with patients on blood pressure and cholesterol meds.",
+        who: "Seniors on blood pressure or cholesterol meds, and their spouses.",
+        counter: "Free blood pressure checks all month, and a refill check on heart meds at every pickup.",
+        front: "Blood pressure monitors on the end cap. Valentine's cards and candy by the register.",
+        campaign: "Wear Red Day, Fri Feb 5: staff wear red and offer a free blood pressure check to everyone at the counter.",
+        vendor: "A blood pressure monitor brand rep, for a demo unit and a display.",
+        line: "It's heart month. Want a free blood pressure check while we get this ready?"
+      },
+      {
+        theme: "Valentine's gift table", push: "Valentine's cards and candy", big: "Valentine's Day", drives: ["Front store"],
+        why: "Valentine's Day is Sun, Feb 14, and you already carry cards, candy and gifts.",
+        who: "Seniors shopping for a spouse, kids and grandkids.",
+        counter: "Mention the gift table at pickup.",
+        front: "Valentine's cards, candy and small gifts on a table by the register.",
+        campaign: "A gift table by the door from Feb 1, with a handwritten 'Valentine's cards here' sign.",
+        vendor: "Your greeting card supplier, for display help.",
+        line: "Valentine's Day is Sunday the 14th. Our cards and candy are right up front."
+      },
+      {
+        theme: "Winter skin care", push: "Lotions and dry skin aisle", big: "Heart Month", drives: ["Front store"],
+        why: "Dry winter air is hard on skin.",
+        who: "Seniors, and anyone with dry or itchy skin in winter.",
+        counter: "Pharmacist help picking a lotion or skin product.",
+        front: "Lotions, lip balm and skin care on the end cap.",
+        campaign: "A 'Winter skin' end cap with a handwritten sign, plus lotion samples at the register if a rep provides them.",
+        vendor: "A skin care brand rep, for samples and a display.",
+        line: "Dry skin this winter? Ask us which lotions to try."
+      }
+    ]
+  },
+  {
+    month: "March", season: "spring", icon: "drop", pick: 0,
+    dates: [
+      { d: "2027-03-23", name: "Diabetes Alert Day", anchor: true, src: "American Diabetes Association: the fourth Tuesday in March" }
+    ],
+    plans: [
+      {
+        theme: "Diabetes alert day", push: "Free diabetes risk test", drives: ["Rx", "Front store"],
+        why: "Diabetes Alert Day is Tue, Mar 23. It's an easy way to start the talk with patients who may be at risk, and with their families.",
+        who: "Seniors with risk factors, their families, and patients already on diabetes meds.",
+        counter: "The ADA's free type 2 diabetes risk test. Diabetic shoe fittings and a supply check for patients already managing diabetes.",
+        front: "Meters, test strips, glucose tabs and diabetic socks on the end cap.",
+        campaign: "Print the ADA risk test and hand it out at the register all week. The pharmacist goes over any high score with the patient.",
+        vendor: "A diabetic supply rep, for meters, strips and socks. Ask about demo meters.",
+        line: "Diabetes Alert Day is March 23. Want to take a quick risk test with us?"
+      },
+      {
+        theme: "Nutrition month", push: "Supplement check", drives: ["Rx", "Front store"],
+        why: "March is National Nutrition Month, a good time to ask what vitamins and supplements patients take with their prescriptions.",
+        who: "Seniors who take vitamins, herbals or supplements with prescriptions.",
+        counter: "Supplement check: the pharmacist looks for clashes with prescriptions. Offer a nutrition consult to anyone who wants more.",
+        front: "Vitamins and supplements on the end cap, with a 'Check with us first' sign.",
+        campaign: "Bring-your-supplements week: patients bring in what they take, and the pharmacist checks it against their prescriptions.",
+        vendor: "A vitamin brand rep, for a display and samples.",
+        line: "Taking any vitamins or supplements? We can check them against your prescriptions.",
+        dates: [{ all: true, name: "National Nutrition Month", short: "Nutrition Month", src: "Academy of Nutrition and Dietetics" }]
+      },
+      {
+        theme: "Poison prevention week", push: "Meds up high for grandkids", drives: ["Rx", "Front store"],
+        why: "National Poison Prevention Week is in late March. Pill bottles at a grandparent's house are easy for small hands to reach.",
+        who: "Grandparents who babysit or have grandkids over.",
+        counter: "Offer child-resistant caps to anyone who switched to easy-open caps. Share the Poison Help number: 1-800-222-1222.",
+        front: "An 'Up and away' sign by the register, next to first aid items.",
+        campaign: "Staff remind every grandparent at pickup to keep meds up high and out of sight when grandkids visit.",
+        vendor: "Your regional poison center, for patient flyers if they offer them.",
+        line: "Grandkids coming over? Keep your pill bottles up high and out of sight.",
+        dates: [{ d: "2027-03-21", end: "2027-03-27", name: "National Poison Prevention Week", short: "Poison Prevention Week", tbc: true, src: "Proclaimed each year for the third full week of March" }]
+      }
+    ]
+  },
+  {
+    month: "April", season: "spring", icon: "bag", pick: 0,
+    dates: [
+      { d: "2027-04-24", name: "DEA Prescription Drug Take Back Day", short: "Take Back Day", tbc: true, src: "DEA sets it each year. The last two were Sat, Apr 25 and Sat, Oct 24, 2026." }
+    ],
+    plans: [
+      {
+        theme: "Clean out the cabinet", push: "Brown bag med review", big: "Take Back Day", drives: ["Rx", "Front store"],
+        why: "DEA Take Back Day is in late April, and spring cleaning is on people's minds. A bag of old bottles is the easiest way to start a med review.",
+        who: "Seniors on several meds, and adult kids helping a parent clean out the cabinet.",
+        counter: "Brown bag review: patients bring every bottle in a bag, and the pharmacist sorts what to keep and what to get rid of.",
+        front: "Allergy medicines on the end cap for spring pollen, with first aid restock next to it.",
+        campaign: "Brown bag week before Take Back Day: hand out paper bags at pickup, and point people to DEA's Take Back site finder.",
+        vendor: "An allergy brand rep, for an end cap display.",
+        line: "Spring cleaning? Bring your pill bottles in a bag, and we'll go through them with you."
+      },
+      {
+        theme: "Foot health month", push: "Diabetic shoe fittings", big: "Foot Health Month", drives: ["Rx", "Front store"],
+        why: "April is Foot Health Awareness Month, and your pharmacist is a certified diabetic shoe fitter.",
+        who: "Seniors with diabetes, foot pain or balance worries.",
+        counter: "Diabetic shoe fittings, walk-in or by appointment. Ask diabetes patients when they last had a foot exam.",
+        front: "Foot care, insoles, compression stockings and diabetic socks on the end cap.",
+        campaign: "A window sign: 'Diabetic shoe fittings here. Walk in.' Staff mention it to every diabetes patient at pickup.",
+        vendor: "A diabetic shoe supplier, for a display and catalog.",
+        line: "Have diabetes? Our pharmacist does diabetic shoe fittings. Want to set one up?",
+        dates: [{ all: true, name: "Foot Health Awareness Month", short: "Foot Health Month", src: "American Podiatric Medical Association" }]
+      },
+      {
+        theme: "Spring allergy month", push: "Allergy aisle up front", big: "Take Back Day", drives: ["Front store"],
+        why: "Tree pollen season is in full swing in April.",
+        who: "Seniors and families with spring allergies.",
+        counter: "The pharmacist checks any allergy medicine against the patient's other meds.",
+        front: "Allergy medicines, saline rinses and tissues on the end cap.",
+        campaign: "An 'Ask before you buy' sign on the allergy shelf for anyone on several meds.",
+        vendor: "An allergy brand rep, for a display, and co-op money if they offer it.",
+        line: "Allergies acting up? Ask us which allergy medicines are okay with your other meds."
+      }
+    ]
+  },
+  {
+    month: "May", season: "spring", icon: "tulip", pick: 0,
+    dates: [
+      { d: "2027-05-09", name: "Mother's Day: cards and gifts up front the week before", short: "Mother's Day", src: "Second Sunday in May" },
+      { d: "2027-05-28", name: "Don't Fry Day: sunscreen up front before Memorial Day (May 31)", short: "Don't Fry Day", src: "National Council on Skin Cancer Prevention: the Friday before Memorial Day" }
+    ],
+    plans: [
+      {
+        theme: "Older Americans Month", push: "Senior thank-you day", big: "Mother's Day", drives: ["Rx", "Front store", "Vaccines"],
+        why: "May is Older Americans Month, and most of your patients are seniors. It's a month to thank them where they can see it.",
+        who: "Every senior patient, plus the adult kids and caregivers who pick up for them.",
+        counter: "Free blood pressure checks on senior day. Shingles, pneumonia and RSV shot check: ask your pharmacist if it's right for you.",
+        front: "Home health aisle (canes, walkers, bath safety) and Mother's Day cards. Sunscreen up front by Memorial Day.",
+        campaign: "Senior thank-you day on one weekday in mid-May: free blood pressure checks, a seat by the counter, and staff thank every senior by name.",
+        vendor: "The county aging office (COSA), for flyers on meals and senior programs. Or a home health supplier, for a display.",
+        line: "May is Older Americans Month. Thank you for trusting us with your care.",
+        dates: [{ all: true, name: "Older Americans Month", src: "Administration for Community Living" }]
+      },
+      {
+        theme: "Arthritis awareness month", push: "Braces and easy-open caps", big: "Arthritis Month", drives: ["Front store", "Rx"],
+        why: "May is Arthritis Awareness Month, a good time to make pill bottles and daily tasks easier for stiff hands.",
+        who: "Seniors with arthritis, and anyone who struggles with pill bottle caps.",
+        counter: "Offer easy-open caps to anyone who struggles with bottles. The pharmacist checks pain relievers against other meds.",
+        front: "Braces, supports, pain rubs and heat wraps on the end cap.",
+        campaign: "Staff fit knee and wrist supports at the counter on request, with a sign by the register.",
+        vendor: "A braces and supports supplier, for a display and fitting samples.",
+        line: "Bottle caps hard to open? We can switch you to easy-open caps today.",
+        dates: [{ all: true, name: "Arthritis Awareness Month", short: "Arthritis Month", src: "Arthritis Foundation" }]
+      },
+      {
+        theme: "Better hearing and vision", push: "Eye and ear care aisle", big: "Better Hearing Month", drives: ["Front store", "Rx"],
+        why: "May is Better Hearing and Speech Month and Healthy Vision Month. Hearing and sight matter most when a new med gets explained.",
+        who: "Seniors with hearing or vision changes, and their families.",
+        counter: "Offer written instructions with every new prescription, and face patients when you explain a med.",
+        front: "Ear care and eye care items on the end cap.",
+        campaign: "Clear counter week: staff speak slowly, face patients and offer a written note with every new prescription.",
+        vendor: "An eye and ear care brand rep, for a display and samples.",
+        line: "Want us to write down how to take this new medicine?",
+        dates: [
+          { all: true, name: "Better Hearing and Speech Month", short: "Better Hearing Month", src: "American Speech-Language-Hearing Association" },
+          { all: true, name: "Healthy Vision Month", src: "National Eye Institute" }
+        ]
+      }
+    ]
+  },
+  {
+    month: "June", season: "summer", icon: "leaves", pick: 0,
+    dates: [
+      { d: "2027-06-20", name: "Father's Day: cards and gifts up front the week before", short: "Father's Day", src: "Third Sunday in June" },
+      { d: "2027-06-21", name: "First day of summer: poison ivy and bug season", short: "Summer starts", anchor: true, src: "U.S. Naval Observatory (10:11 a.m. Eastern)" }
+    ],
+    plans: [
+      {
+        theme: "Poison ivy season", push: "Poison ivy and bug aisle", drives: ["Front store", "Rx"],
+        why: "Yard work and gardening pick up in June, and poison ivy and ticks are common in southeast PA.",
+        who: "Seniors who garden or do yard work, and grandparents taking kids outside.",
+        counter: "Pharmacist help picking poison ivy products. As the heat sets in, a check on meds that make hot days harder.",
+        front: "Poison ivy wash, hydrocortisone, calamine, bug spray and tick removers on the end cap.",
+        campaign: "A 'Leaves of three' sign at the door with a photo of poison ivy, next to a small table of poison ivy and bug products.",
+        vendor: "A first aid brand rep, for a display and samples.",
+        line: "Working in the yard this summer? Ask us which poison ivy products to keep at home."
+      },
+      {
+        theme: "Men's health month", push: "Free BP checks for dads", drives: ["Rx", "Front store", "Vaccines"],
+        why: "June is Men's Health Month, and Father's Day (Sun, Jun 20) brings families in for cards.",
+        who: "Senior men, and the family who nudges them.",
+        counter: "Free blood pressure checks for men all month. Shingles and pneumonia shot check: ask your pharmacist if it's right for you.",
+        front: "Father's Day cards and gifts, plus shaving and men's care up front.",
+        campaign: "Bring Dad in: a free blood pressure check for any dad or grandpa the week before Father's Day.",
+        vendor: "A men's care brand rep, for a display.",
+        line: "Picking up for Dad? Bring him by for a free blood pressure check this week.",
+        dates: [{ all: true, name: "Men's Health Month", src: "Men's Health Network" }]
+      },
+      {
+        theme: "Summer travel kit", push: "Refills before trips", drives: ["Rx", "Front store"],
+        why: "Summer trips mean early refills, med lists and travel kits.",
+        who: "Seniors heading down the shore or traveling to see family.",
+        counter: "Check refills a week before trips, and print a med list for every traveler.",
+        front: "Travel-size first aid, motion sickness items, sunscreen and pill cases.",
+        campaign: "A 'Going down the shore?' sign at pickup. Staff ask about trips and offer a printed med list.",
+        vendor: "A first aid kit supplier, for a travel kit display.",
+        line: "Traveling this summer? Let's make sure your refills and med list are ready before you go."
+      }
+    ]
+  },
+  {
+    month: "July", season: "summer", icon: "sun", pick: 0,
+    dates: [
+      { all: true, name: "UV Safety Awareness Month", short: "UV Safety Month", anchor: true, src: "Observed by health departments and hospitals" },
+      { d: "2027-07-04", name: "Fourth of July: sunscreen and bug spray up front the week before", short: "Fourth of July", src: "Federal holiday (a Sunday this year)" }
+    ],
+    plans: [
+      {
+        theme: "Sun safety month", push: "Sunscreen up front", drives: ["Front store", "Rx"],
+        why: "July is UV Safety Awareness Month and the peak of beach and pool season. Some common meds make skin burn faster.",
+        who: "Seniors at the shore, the pool or the garden, and anyone on meds that raise sun sensitivity.",
+        counter: "Flag meds that make skin more sensitive to the sun, and walk those patients to the sunscreen.",
+        front: "Sunscreen, after-sun aloe and SPF lip balm on the end cap, up before July 4.",
+        campaign: "Sunscreen at the register all month, plus a 'Your meds and the sun: ask us' sign at pickup.",
+        vendor: "A sunscreen brand rep, for samples and a display. Ask about co-op money.",
+        line: "Some medicines make you burn faster. Want us to check yours before you head out?"
+      },
+      {
+        theme: "Heat and hydration", push: "Heat check on meds", drives: ["Rx", "Front store"],
+        why: "July is usually the hottest month around Philadelphia, and some meds make heat harder on the body.",
+        who: "Seniors who live alone, and anyone on water pills or other meds that affect heat.",
+        counter: "Heat check at pickup for patients on water pills and other heat-sensitive meds.",
+        front: "Electrolyte drinks and water bottles by the register.",
+        campaign: "A 'Beat the heat' sign at the register, with the county's cooling center list when it's posted.",
+        vendor: "An electrolyte drink brand rep, for a display.",
+        line: "Hot week ahead. Some meds make heat harder. Want us to check yours?"
+      },
+      {
+        theme: "First aid ready", push: "First aid restock table", big: "Fourth of July", drives: ["Front store"],
+        why: "Cookouts, pools and fireworks mean small cuts and burns. July is a natural time to restock first aid.",
+        who: "Seniors and grandparents hosting summer get-togethers.",
+        counter: "Point patients to the first aid table at pickup.",
+        front: "First aid kits, bandages, burn gel and antiseptic on a table by the door.",
+        campaign: "A first aid table by the door with a short 'Restock your kit' checklist.",
+        vendor: "A first aid brand rep, for a display and kits.",
+        line: "Hosting this summer? Grab a first aid restock from the table by the door."
+      }
+    ]
+  },
+  {
+    month: "August", season: "summer", icon: "syringe", pick: 0,
+    dates: [],
+    plans: [
+      {
+        theme: "Vaccine catch-up month", push: "Whooping cough shots", big: "Immunization Month", drives: ["Vaccines"],
+        why: "August is National Immunization Awareness Month, right before fall shots start. Grandparents around babies and young kids are the people to reach.",
+        who: "Grandparents, adults who never had a whooping cough shot, and seniors asking about shingles, pneumonia or RSV.",
+        counter: "Shot check at pickup: whooping cough, shingles, pneumonia and RSV. Ask your pharmacist if it's right for you. Start a flu shot list for September.",
+        front: "Thermometers, hand soap and tissues ahead of fall.",
+        campaign: "One question at every pickup: 'Want us to check which shots you might be due for?' Walk-ins are welcome, so it can happen right then.",
+        vendor: "Your vaccine suppliers' reps, for patient handouts and reminder cards.",
+        line: "Seeing the grandkids soon? Ask your pharmacist if a whooping cough shot is right for you.",
+        dates: [{ all: true, name: "National Immunization Awareness Month", short: "Immunization Month", src: "CDC" }]
+      },
+      {
+        theme: "Late summer allergies", push: "Allergy aisle for ragweed", drives: ["Front store"],
+        why: "Ragweed pollen starts in mid-August in southeast PA and runs into fall.",
+        who: "Seniors and families with fall allergies.",
+        counter: "The pharmacist checks any allergy medicine against the patient's other meds.",
+        front: "Allergy medicines, eye drops and tissues on the end cap.",
+        campaign: "A 'Ragweed is here' sign on the allergy shelf, with 'Ask before you buy' for anyone on several meds.",
+        vendor: "An allergy brand rep, for an end cap display.",
+        line: "Ragweed season is starting. Ask us which allergy medicines are okay with your other meds."
+      },
+      {
+        theme: "Carry your med list", push: "Printed wallet med lists", drives: ["Rx"],
+        why: "A wallet med list helps at every doctor visit and in an emergency.",
+        who: "Seniors on several meds, and caregivers who manage a parent's meds.",
+        counter: "Print a current med list at pickup for anyone who wants one, and update it with the pharmacist.",
+        front: "Pill organizers by the register.",
+        campaign: "Med list week: staff offer a printed med list with every pickup.",
+        vendor: "None needed.",
+        line: "Want a printed list of your meds for your wallet? We can print one now."
+      }
+    ]
+  },
+  {
+    month: "September", season: "fall", icon: "shield", pick: 0,
+    dates: [
+      { d: "2027-09-06", name: "Labor Day: flu shot signs go up", short: "Labor Day", src: "Federal holiday" },
+      { d: "2027-09-20", end: "2027-09-24", name: "Falls Prevention Awareness Week", short: "Falls Prevention Week", tbc: true, src: "National Council on Aging. 2026 was Sept 21 to 25." }
+    ],
+    plans: [
+      {
+        theme: "Flu shot kickoff", push: "Walk-in flu shots", big: "Labor Day", drives: ["Vaccines", "Front store"],
+        why: "CDC says September and October are generally good times for a flu shot. Late September is also Falls Prevention Awareness Week.",
+        who: "Every senior, their caregivers, and patients with diabetes, heart or lung conditions.",
+        counter: "Flu shots, walk-in or by appointment. Ask your pharmacist if it's right for you. A med review for anyone worried about falls.",
+        front: "Fall safety by the counter: canes, walkers and bath safety, with staff to help fit them.",
+        campaign: "Flu shot kickoff the week after Labor Day: a 'Flu shots today, walk in' sign out front, and staff ask every adult at pickup.",
+        vendor: "Your flu vaccine supplier's rep, for posters and reminder cards. Or a home health supplier, for a fall safety display.",
+        line: "Flu shots are here, walk-ins welcome. Ask your pharmacist if it's right for you."
+      },
+      {
+        theme: "Falls prevention week", push: "Fall risk med review", big: "Falls Prevention Week", drives: ["Rx", "Front store"],
+        why: "Falls Prevention Awareness Week is in late September. Some meds cause dizziness, and your home health aisle has canes, walkers and bath safety.",
+        who: "Seniors who have fallen, feel unsteady, or take meds that cause dizziness.",
+        counter: "Med review for fall risk: the pharmacist looks for meds that cause dizziness or sleepiness.",
+        front: "Canes, walkers, bath seats and grab bars, with staff to help fit them.",
+        campaign: "A fall safety corner by the counter: a cane and walker set up to try, and a 'Worried about falling? Ask us' sign.",
+        vendor: "A home health supplier, for a fall safety display.",
+        line: "Feeling unsteady lately? The pharmacist can check if any of your meds play a part."
+      },
+      {
+        theme: "Cholesterol check month", push: "Cholesterol refill check", big: "Cholesterol Month", drives: ["Rx"],
+        why: "September is National Cholesterol Education Month, a good time to check that cholesterol meds get refilled on time.",
+        who: "Seniors on cholesterol meds.",
+        counter: "Refill check on cholesterol meds at every pickup, and time for questions about side effects.",
+        front: "Pill organizers by the register.",
+        campaign: "Refill week: staff check the next refill date on every cholesterol med at pickup.",
+        vendor: "None needed.",
+        line: "Taking a cholesterol med? Let's check your next refill date while you're here.",
+        dates: [{ all: true, name: "National Cholesterol Education Month", short: "Cholesterol Month", src: "CDC" }]
+      }
+    ]
+  },
+  {
+    month: "October", season: "fall", icon: "star", pick: 0,
+    dates: [
+      { all: true, name: "American Pharmacists Month", short: "Pharmacists Month", src: "American Pharmacists Association (APhA)" },
+      { d: "2027-10-15", name: "Medicare open enrollment starts (runs to Dec 7)", short: "Open enrollment starts", src: "Medicare.gov" },
+      { d: "2027-10-17", end: "2027-10-23", name: "National Pharmacy Week", short: "Pharmacy Week", tbc: true, src: "ASHP: the third full week of October. 2026 was Oct 18 to 24." },
+      { d: "2027-10-19", name: "Pharmacy Technician Day", short: "Tech Day", anchor: true, tbc: true, src: "PTCB: the Tuesday of National Pharmacy Week. 2026 was Tue, Oct 20." },
+      { d: "2027-10-23", name: "DEA Take Back Day (fall)", short: "Take Back Day", tbc: true, src: "DEA sets it each year. Oct 23 is the likely Saturday." }
+    ],
+    plans: [
+      {
+        theme: "Pharmacy pride month", push: "Medicare checks from Oct 15", drives: ["Rx", "Front store"],
+        why: "October is American Pharmacists Month, with National Pharmacy Week and Pharmacy Technician Day. Medicare open enrollment starts Oct 15.",
+        who: "Every patient, and seniors checking their Medicare drug coverage.",
+        counter: "From Oct 15, help patients look up their own drugs on Medicare's Plan Finder, and never recommend a plan. Free counseling: PA MEDI, 1-800-783-7067.",
+        front: "Halloween candy and cards up front, plus cough and cold items as the weather turns.",
+        campaign: "Tech Day, Tue Oct 19: a big 'Thank your tech' card at the counter for patients to sign, and a team photo by the register.",
+        vendor: "PA MEDI, Pennsylvania's free Medicare counseling. Ask if a counselor can spend an afternoon in the store.",
+        line: "Medicare open enrollment starts October 15. Want help checking your drug coverage on Plan Finder?"
+      },
+      {
+        theme: "Medicare check month", push: "Plan Finder help by Dec 7", drives: ["Rx"],
+        why: "Medicare open enrollment runs Oct 15 to Dec 7. A plan that drops a patient's drug can cost them a lot, and can cost you a patient.",
+        who: "Every Medicare patient, and the adult kids who help them choose.",
+        counter: "Sit down with patients to look up their own drugs on Plan Finder. Never recommend a plan. Send them to PA MEDI (1-800-783-7067) for free counseling.",
+        front: "A 'Medicare questions? Start here' sign, and a printout of each patient's drug list on request.",
+        campaign: "Medicare check afternoons, twice a week from Oct 15: patients bring their card and drug list, and staff help them look up coverage.",
+        vendor: "PA MEDI or the county aging office (COSA), for a counselor visit.",
+        line: "Open enrollment ends December 7. Want to check your drug coverage with us first?"
+      },
+      {
+        theme: "Talk about your meds", push: "Questions at every pickup", drives: ["Rx"],
+        why: "October is Talk About Prescriptions Month, a good month to invite questions at the counter.",
+        who: "Every patient, and anyone starting a new med.",
+        counter: "A short talk with the pharmacist on every new prescription, and a full med review for patients on many meds.",
+        front: "Pill organizers by the register.",
+        campaign: "A 'Questions about your meds? Ask us' sign at pickup, and staff ask the question out loud.",
+        vendor: "None needed.",
+        line: "Any questions about this medicine before you go? The pharmacist can help.",
+        dates: [{ all: true, name: "Talk About Prescriptions Month", short: "Talk About Rx Month", src: "National Council on Patient Information and Education" }]
+      }
+    ]
+  },
+  {
+    month: "November", season: "fall", icon: "ring", pick: 0,
+    dates: [
+      { d: "2027-11-25", name: "Thanksgiving: thank patients at pickup that week", short: "Thanksgiving", src: "Federal holiday" }
+    ],
+    plans: [
+      {
+        theme: "Diabetes care month", push: "Diabetic shoes and supplies", big: "World Diabetes Day", drives: ["Rx", "Front store"],
+        why: "November is National Diabetes Month, and World Diabetes Day is Nov 14. This second diabetes push is for patients already managing it.",
+        who: "Patients already managing diabetes, and the family who help them.",
+        counter: "Diabetic shoe fittings, meter checks and a supply check before the holidays.",
+        front: "Meters, strips, diabetic socks, foot care and sugar-free candy for the holidays.",
+        campaign: "Diabetes day, Sat Nov 13 (World Diabetes Day is a Sunday, when you're closed): shoe fittings and meter checks, walk in.",
+        vendor: "A diabetic supply rep or diabetic shoe supplier, to help on the day.",
+        line: "November is diabetes month. Want us to check your meter and supplies before the holidays?",
+        dates: [
+          { all: true, name: "National Diabetes Month", short: "Diabetes Month", src: "NIDDK (National Institutes of Health)" },
+          { d: "2027-11-13", name: "Diabetes day in the store", suggested: true, src: "Suggested. World Diabetes Day falls on a Sunday." },
+          { d: "2027-11-14", name: "World Diabetes Day", src: "International Diabetes Federation. Every Nov 14." }
+        ]
+      },
+      {
+        theme: "Caregiver thank-you month", push: "Help for caregivers", big: "Caregivers Month", drives: ["Rx", "Front store"],
+        why: "November is National Family Caregivers Month, a time to thank the people who pick up for someone else.",
+        who: "Adult kids and spouses who pick up meds for someone else.",
+        counter: "With the patient's OK, offer caregivers a printed med list and a time to talk with the pharmacist.",
+        front: "Incontinence supplies, bath safety and home health items, with staff to help.",
+        campaign: "Caregiver thank-you week: a handwritten thank-you note for every caregiver at pickup.",
+        vendor: "The county aging office (COSA), for caregiver support flyers.",
+        line: "Picking up for someone you care for? Thank you. Can we help with anything else?",
+        dates: [{ all: true, name: "National Family Caregivers Month", short: "Caregivers Month", src: "Caregiver Action Network" }]
+      },
+      {
+        theme: "COPD and lung health", push: "Inhaler check at pickup", big: "COPD Month", drives: ["Rx", "Front store"],
+        why: "November is COPD Awareness Month, as cold air sets in. A good month for a quick inhaler check.",
+        who: "Patients with COPD or asthma, and caregivers who run nebulizers.",
+        counter: "Inhaler technique check at pickup, and refill timing for daily inhalers.",
+        front: "Nebulizers and supplies, with staff to show how they work.",
+        campaign: "Inhaler check week: anyone picking up an inhaler gets a one-minute technique check.",
+        vendor: "A respiratory supply rep, for a nebulizer display.",
+        line: "Picking up an inhaler? Want a quick check on how you're using it?",
+        dates: [{ all: true, name: "COPD Awareness Month", short: "COPD Month", src: "COPD Foundation" }]
+      }
+    ]
+  },
+  {
+    month: "December", season: "winter", icon: "gift", pick: 0,
+    dates: [
+      { d: "2027-12-07", name: "Medicare open enrollment ends", short: "Enrollment ends", src: "Medicare.gov" },
+      { d: "2027-12-31", name: "Last day for many FSA plans (check yours)", short: "FSA year end", src: "IRS rules. Some plans add a grace period or carryover." }
+    ],
+    plans: [
+      {
+        theme: "Gift of health", push: "Gifts, cards and FSA dollars", big: "Enrollment ends", drives: ["Front store", "Vaccines", "Rx"],
+        why: "Holiday shopping, FSA money that may run out Dec 31, and family visits with new babies all land this month.",
+        who: "Seniors shopping for family, families with FSA money left, and grandparents meeting a new baby.",
+        counter: "Last call for Medicare coverage checks by Dec 7. Whooping cough and flu shots before holiday visits: ask your pharmacist if it's right for you.",
+        front: "Gift sets, cards, candy and stocking stuffers up front, with tags on FSA-eligible items.",
+        campaign: "FSA reminder at the register: staff ask 'Any FSA money left this year?' and point to the tagged items.",
+        vendor: "Your wholesaler's holiday program or a gift set supplier, for a display.",
+        line: "Any FSA money left for this year? Ask us which items here may qualify."
+      },
+      {
+        theme: "Holiday visit shots", push: "Shots before baby visits", drives: ["Vaccines"],
+        why: "Families get together in December, and new babies are too young for some shots. Grandparents and visitors can ask about whooping cough and flu shots first.",
+        who: "Grandparents and family who'll be around a new baby.",
+        counter: "Whooping cough and flu shots for holiday visitors, walk-in. Ask your pharmacist if it's right for you.",
+        front: "Hand soap, sanitizer and tissues by the register.",
+        campaign: "A 'Meeting the new baby?' sign at pickup, and staff ask every grandparent.",
+        vendor: "Your vaccine suppliers' reps, for handouts.",
+        line: "Meeting a new grandbaby this holiday? Ask your pharmacist if a whooping cough shot is right for you."
+      },
+      {
+        theme: "Patient thank-you month", push: "Thank-you notes in bags", drives: ["Rx", "Front store"],
+        why: "End the year by thanking the people who keep you in business. It costs almost nothing.",
+        who: "Every patient, most of all your longtime seniors.",
+        counter: "Staff thank every patient by name at pickup the week before Christmas.",
+        front: "Holiday cards and candy at the register.",
+        campaign: "A short thank-you note in every bag from Dec 13 to 24.",
+        vendor: "None needed.",
+        line: "Thanks for choosing us this year. We're glad you're here."
+      }
+    ]
+  }
+];
+
+// The "Start now" box at the top. It shows until the end of January 2027.
+const START_NOW = {
+  title: "Whooping cough shots for adults and grandparents",
+  why: "Whooping cough is showing up locally, and families get together over the holidays.",
+  who: "Adults who never had a whooping cough (Tdap) shot, most of all anyone who'll be around a new baby.",
+  counter: "Walk-ins welcome. Ask your pharmacist if it's right for you.",
+  campaign: "Staff ask every grandparent at pickup: 'Will you be around a new baby this winter?'",
+  line: "Never had a whooping cough shot? Ask your pharmacist if it's right for you."
+};
+
+const HOW_TO = [
+  'Tap "Add these dates to my phone" once. Every date lands on your calendar as an all-day reminder.',
+  "At the start of each month, open that month's card and go over the plan with the team.",
+  "About four weeks ahead, call the rep in the vendor line for samples, a display or co-op money. All of it is optional.",
+  "Put the in-store campaign on the staff schedule, and tape the counter line by the register.",
+  "If a topic doesn't fit your patients, pick one of its two swaps and tell Lucas. He switches it, and the link stays the same."
+];
+// ====== END OF CALENDAR DATA ======
+
+
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const TAG = { "Rx": "rx", "Front store": "fs", "Vaccines": "vx" };
+const ICON = {
+  bottle: '<path d="M8.5 3h7v3h-7z"/><path d="M7.5 6h9v2.2c0 .6-.3 1.1-.8 1.4l-.2.1V19a2 2 0 0 1-2 2h-3a2 2 0 0 1-2-2V9.7l-.2-.1a1.6 1.6 0 0 1-.8-1.4z"/><path d="M12 12.5v4M10 14.5h4"/>',
+  heart: '<path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/>',
+  drop: '<path d="M12 3.2s-6.2 6.8-6.2 11.3a6.2 6.2 0 0 0 12.4 0C18.2 10 12 3.2 12 3.2z"/><path d="M9.2 14.8a2.9 2.9 0 0 0 2.4 2.7"/>',
+  bag: '<path d="M5.5 8.5h13l-1.1 12H6.6z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/>',
+  tulip: '<path d="M12 21v-8.5"/><path d="M12 12.5c-2.9 0-5-2.1-5-5V4.3l2.5 2.1L12 4l2.5 2.4L17 4.3v3.2c0 2.9-2.1 5-5 5z"/><path d="M12 18.5c-2 0-3.9-1-4.9-2.8M12 18.5c2 0 3.9-1 4.9-2.8"/>',
+  leaves: '<path d="M12 21v-7"/><path d="M12 14c-1.7-2.7-1.7-6.3 0-9.6 1.7 3.3 1.7 6.9 0 9.6z"/><path d="M12 14c-3.2.2-6.1-1.6-7.1-4.7 3.2-.6 6.1 1.5 7.1 4.7z"/><path d="M12 14c3.2.2 6.1-1.6 7.1-4.7-3.2-.6-6.1 1.5-7.1 4.7z"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/>',
+  syringe: '<path d="M14.6 6.6l2.8 2.8-8 8-2.8-2.8z"/><path d="M13.5 5.5l5 5"/><path d="M16 8l3.5-3.5M18 3l3 3"/><path d="M8 16l-4.5 4.5"/><path d="M11.6 9.6l.9.9M9.6 11.6l.9.9"/>',
+  shield: '<path d="M12 3l7 2.8v5.4c0 4.4-3 8.2-7 9.8-4-1.6-7-5.4-7-9.8V5.8z"/><path d="M12 9v6M9 12h6"/>',
+  star: '<path d="M12 3.6l2.6 5.2 5.8.9-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.9z"/>',
+  ring: '<circle cx="12" cy="12" r="7.6"/><circle cx="12" cy="12" r="4.6"/>',
+  gift: '<path d="M4 9.5h16V13H4z"/><path d="M5.5 13v7.5h13V13M12 9.5v11"/><path d="M12 9.5c-1.4-3.4-5-4-5-1.8 0 1.4 2.5 1.8 5 1.8zM12 9.5c1.4-3.4 5-4 5-1.8 0 1.4-2.5 1.8-5 1.8z"/>'
+};
+const svg = k => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[k] || ""}</svg>`;
+const STAR = '<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.4 1.1 6.2L12 17l-5.6 3 1.1-6.2-4.6-4.4 6.3-.9z"/></svg>';
+const SEASON = { winter: "Winter", spring: "Spring", summer: "Summer", fall: "Fall" };
+
+const plan = m => m.plans[m.pick] || m.plans[0];
+const toDate = s => { const [y, mo, d] = s.split("-").map(Number); return new Date(y, mo - 1, d); };
+const fmt = (s, o) => toDate(s).toLocaleDateString("en-US", o);
+const range = e => {
+  const a = toDate(e.d), b = toDate(e.end);
+  return `${fmt(e.d, { month: "short", day: "numeric" })} to ${a.getMonth() === b.getMonth() ? b.getDate() : fmt(e.end, { month: "short", day: "numeric" })}`;
+};
+const dayLabel = e => e.all ? "All month" : e.end ? range(e) : fmt(e.d, { weekday: "short", month: "short", day: "numeric" });
+const cardDay = e => e.all ? "All month" : e.end ? range(e) : fmt(e.d, { month: "short", day: "numeric" });
+const datesOf = m => [...(m.dates || []), ...(plan(m).dates || [])].sort((a, b) => (a.all ? "0" : a.d).localeCompare(b.all ? "0" : b.d));
+const anchorOf = m => (m.dates || []).find(e => e.anchor);
+const bigOf = m => { const p = plan(m); return anchorOf(m) || (p.big ? datesOf(m).find(e => e.short === p.big || e.name === p.big) : null); };
+const tags = list => list.map(t => `<span class="tag ${TAG[t] || ""}">${esc(t)}</span>`).join("");
+const flags = e => (e.anchor ? '<span class="flag must">Must-have</span>' : "") + (e.tbc ? '<span class="flag tbc">to confirm</span>' : "") + (e.suggested ? '<span class="flag sug">suggested</span>' : "");
+const dateItem = e => `<li><span class="dd">${esc(dayLabel(e))}</span><span class="dn">${esc(e.name)}${flags(e)}</span><span class="ds">${esc(e.src)}</span></li>`;
+
+// today's marker and the start-now box
+const now = new Date(), Y = now.getFullYear(), M = now.getMonth();
+const markAt = Y === 2027 ? M : Y < 2027 ? 0 : -1;
+const markText = Y === 2027 ? "This month" : "Starts next";
+const startOn = Y < 2027 || (Y === 2027 && M === 0);
+const startKicker = Y < 2027 ? "Start now, before January" : "Start now";
+
+// the year at a glance
+const card = (m, i) => {
+  const p = plan(m), e = bigOf(m);
+  const date = e ? `<span class="c-date">${e.anchor ? STAR + '<span class="vh">Must-have: </span>' : ""}<span>${esc(cardDay(e))} · ${esc(e.short || e.name)}</span>${e.tbc ? '<span class="tbc">to confirm</span>' : ""}</span>` : "";
+  return `<li><button type="button" class="card ${m.season}${i === markAt ? " marked" : ""}" data-i="${i}" aria-haspopup="dialog">`
+    + (i === markAt ? `<span class="c-mark">${markText}</span>` : "")
+    + `<span class="c-top"><span class="c-month">${m.month}</span>${svg(m.icon)}</span>`
+    + `<span class="c-theme">${esc(p.theme)}</span><span class="c-push">${esc(p.push)}</span>${date}`
+    + `<span class="c-tags">${tags(p.drives)}</span></button></li>`;
+};
+$("#grid").innerHTML = MONTHS.map(card).join("");
+
+// every date, and how to use it
+$("#dateList").innerHTML = MONTHS.map(m => {
+  const ds = datesOf(m);
+  return `<div class="dm"><h3>${m.month} <span>${esc(plan(m).theme)}</span></h3>`
+    + (ds.length ? `<ul class="dl">${ds.map(dateItem).join("")}</ul>` : '<p class="muted">No set dates. The campaign runs all month.</p>') + "</div>";
+}).join("");
+$("#howto").innerHTML = HOW_TO.map(t => `<li>${esc(t)}</li>`).join("");
+
+// start-now box
+if (startOn) {
+  $("#startNow").hidden = false;
+  $("#startKicker").textContent = startKicker + ":";
+  const ps = $("#printStart");
+  ps.hidden = false;
+  ps.innerHTML = `<b>${startKicker}:</b> ${esc(START_NOW.title)}. ${esc(START_NOW.counter)}`;
+}
+
+// print pages: two months a page
+const mustNote = m => { const a = anchorOf(m); return a ? `Whichever plan you pick, the must-have date stays: ${a.name}, ${dayLabel(a)}${a.tbc ? " (to confirm)" : ""}.` : ""; };
+const printMonth = m => {
+  const p = plan(m), ds = datesOf(m);
+  const swaps = m.plans.filter((s, j) => j !== (m.pick || 0)).map(s => `<li><b>${esc(s.theme)}.</b> ${esc(s.why)}</li>`).join("");
+  return `<article class="pd ${m.season}"><div class="pd-h"><p class="pd-k">${m.month} · ${SEASON[m.season]}</p><h2>${esc(p.theme)}</h2><div class="tags">${tags(p.drives)}</div></div>`
+    + `<p><b>Why this month.</b> ${esc(p.why)} <b>For:</b> ${esc(p.who)}</p>`
+    + (ds.length ? `<p><b>Dates to know.</b></p><ul>${ds.map(e => `<li>${esc(dayLabel(e))}: ${esc(e.name)}${e.anchor ? " (must-have)" : ""}${e.tbc ? " (to confirm)" : ""}${e.suggested ? " (suggested)" : ""}</li>`).join("")}</ul>` : "")
+    + `<p><b>Pharmacy counter.</b> ${esc(p.counter)}</p><p><b>Front store.</b> ${esc(p.front)}</p>`
+    + `<p><b>In-store campaign.</b> ${esc(p.campaign)}</p><p><b>Vendor opportunity (optional).</b> ${esc(p.vendor)}</p>`
+    + `<p><b>Counter line.</b></p><p class="pd-line">"${esc(p.line)}"</p><p><b>Swap options.</b></p><ul>${swaps}</ul>`
+    + (anchorOf(m) ? `<p>${esc(mustNote(m))}</p>` : "") + "</article>";
+};
+let pages = "";
+for (let i = 0; i < MONTHS.length; i += 2) pages += `<div class="pd-page">${printMonth(MONTHS[i])}${MONTHS[i + 1] ? printMonth(MONTHS[i + 1]) : ""}</div>`;
+$("#printDetails").innerHTML = pages;
+
+// month detail panel
+const dlg = $("#dlg"), body = $("#dlgBody");
+let opener = null;
+if (typeof dlg.showModal !== "function") {
+  dlg.showModal = () => dlg.setAttribute("open", "");
+  dlg.close = () => { dlg.removeAttribute("open"); dlg.dispatchEvent(new Event("close")); };
+}
+const sec = (h, inner) => `<section class="d-sec"><h3>${h}</h3>${inner}</section>`;
+const copyBlock = line => `<blockquote class="quote">${esc(line)}</blockquote><button type="button" class="copy" data-copy="${esc(line)}">Copy line</button>`;
+const planList = s => [
+  ["Push", s.push], ["For", s.who], ["Pharmacy counter", s.counter], ["Front store", s.front],
+  ["In-store campaign", s.campaign], ["Vendor opportunity (optional)", s.vendor], ["Counter line", s.line],
+  (s.dates || []).length && ["Dates", s.dates.map(e => `${dayLabel(e)}: ${e.name}${e.tbc ? " (to confirm)" : ""}`).join("; ")]
+].filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");
+const monthDetail = m => {
+  const p = plan(m), ds = datesOf(m);
+  const swaps = m.plans.map((s, j) => j === (m.pick || 0) ? "" :
+    `<div class="swap"><p class="s-theme">${esc(s.theme)}</p><p>${esc(s.why)}</p><details><summary>See the full plan</summary><dl class="plan">${planList(s)}</dl></details></div>`).join("");
+  return sec("Why this month", `<p>${esc(p.why)}</p><p class="who"><b>For:</b> ${esc(p.who)}</p>`)
+    + sec("Dates to know", ds.length ? `<ul class="dl">${ds.map(dateItem).join("")}</ul>` : '<p class="muted">No set dates this month. Run it any week.</p>')
+    + sec("Pharmacy counter", `<p>${esc(p.counter)}</p>`)
+    + sec("Front store", `<p>${esc(p.front)}</p>`)
+    + sec("In-store campaign", `<p>${esc(p.campaign)}</p>`)
+    + sec('Vendor opportunity <span class="opt">optional</span>', `<p>${esc(p.vendor)}</p>`)
+    + sec("Counter line", copyBlock(p.line))
+    + sec("Swap options", swaps + '<p class="swap-note">Want one of these instead? Tell Lucas. He switches it, and the link stays the same.</p>'
+      + (anchorOf(m) ? `<p class="swap-note">${esc(mustNote(m))}</p>` : ""));
+};
+const startDetail = () => sec("Why now", `<p>${esc(START_NOW.why)}</p><p class="who"><b>For:</b> ${esc(START_NOW.who)}</p>`)
+  + sec("Pharmacy counter", `<p>${esc(START_NOW.counter)}</p>`)
+  + sec("In-store campaign", `<p>${esc(START_NOW.campaign)}</p>`)
+  + sec("Counter line", copyBlock(START_NOW.line));
+
+const navBtn = (el, i) => {
+  el.hidden = i === null;
+  if (i === null) return;
+  el.dataset.go = i;
+  el.textContent = i === "start" ? "\u2190 Start now" : (el.id === "prev" ? "\u2190 " : "") + MONTHS[i].month + (el.id === "next" ? " \u2192" : "");
+};
+function openDetail(i, from) {
+  if (from) opener = from;
+  if (i === "start") {
+    dlg.style.setProperty("--tint", "var(--paper)");
+    $("#dlgKicker").textContent = startKicker;
+    $("#dlgMonth").hidden = true;
+    $("#dlgTitle").textContent = START_NOW.title;
+    $("#dlgTags").innerHTML = tags(["Vaccines"]);
+    body.innerHTML = startDetail();
+    navBtn($("#prev"), null);
+    navBtn($("#next"), 0);
+  } else {
+    const m = MONTHS[i], p = plan(m);
+    dlg.style.setProperty("--tint", `var(--${m.season})`);
+    $("#dlgKicker").textContent = SEASON[m.season] + (i === markAt ? ` · ${markText}` : "");
+    $("#dlgMonth").hidden = false;
+    $("#dlgMonth").textContent = m.month;
+    $("#dlgTitle").textContent = p.theme;
+    $("#dlgTags").innerHTML = tags(p.drives);
+    body.innerHTML = monthDetail(m);
+    navBtn($("#prev"), i > 0 ? i - 1 : (startOn ? "start" : 11));
+    navBtn($("#next"), i < 11 ? i + 1 : 0);
+  }
+  body.scrollTop = 0;
+  if (!dlg.open) { dlg.showModal(); document.documentElement.classList.add("lock"); }
+  try { history.replaceState(null, "", "#" + (i === "start" ? "start-now" : MONTHS[i].month.toLowerCase())); } catch (e) {}
+  $("#close").focus();
+}
+dlg.addEventListener("close", () => {
+  document.documentElement.classList.remove("lock");
+  try { history.replaceState(null, "", location.href.split("#")[0]); } catch (e) {}
+  if (opener) opener.focus();
+});
+$("#grid").addEventListener("click", e => { const c = e.target.closest(".card"); if (c) openDetail(+c.dataset.i, c); });
+$("#startNow").addEventListener("click", e => openDetail("start", e.currentTarget));
+$("#close").addEventListener("click", () => dlg.close());
+for (const id of ["prev", "next"]) $("#" + id).addEventListener("click", e => { const g = e.currentTarget.dataset.go; openDetail(g === "start" ? "start" : +g); });
+dlg.addEventListener("click", e => {
+  if (e.target !== dlg) return;
+  const r = dlg.getBoundingClientRect();
+  if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
+});
+dlg.addEventListener("keydown", e => {
+  if (e.target.closest("summary")) return;
+  if (e.key === "ArrowRight") $("#next").click();
+  if (e.key === "ArrowLeft" && !$("#prev").hidden) $("#prev").click();
+});
+body.addEventListener("click", async e => {
+  const b = e.target.closest(".copy");
+  if (!b) return;
+  const text = b.dataset.copy;
+  try { await navigator.clipboard.writeText(text); }
+  catch (err) {
+    const t = document.createElement("textarea");
+    t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+    document.body.appendChild(t); t.select();
+    try { document.execCommand("copy"); } catch (x) {}
+    t.remove();
+  }
+  b.textContent = "Copied";
+  setTimeout(() => { b.textContent = "Copy line"; }, 1600);
+});
+const fromHash = () => {
+  const h = decodeURIComponent(location.hash.slice(1)).toLowerCase();
+  if (!h) return;
+  if (h === "start-now" && startOn) return openDetail("start");
+  const i = MONTHS.findIndex(m => m.month.toLowerCase() === h);
+  if (i >= 0) openDetail(i);
+};
+addEventListener("hashchange", fromHash);
+fromHash();
+
+// "Add these dates to my phone": one .ics file, built from the data above
+const ymd = s => s.replace(/-/g, "");
+const nextDay = s => { const d = toDate(s); d.setDate(d.getDate() + 1); return `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}`; };
+const icsText = s => String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const enc = new TextEncoder();
+const fold = line => {
+  let out = "", part = "", n = 0;
+  for (const ch of line) {
+    const b = enc.encode(ch).length;
+    if (n + b > 75) { out += part + "\r\n "; part = ch; n = 1 + b; } else { part += ch; n += b; }
+  }
+  return out + part;
+};
+function buildICS() {
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+  const page = /^https?:$/.test(location.protocol) ? location.origin + location.pathname : "";
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Lucas Lawson//MHP 2027 Marketing Calendar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:MHP 2027 marketing calendar"];
+  const add = (uid, start, endExcl, summary, desc) => L.push("BEGIN:VEVENT", `UID:${uid}`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${start}`, `DTEND;VALUE=DATE:${endExcl}`, `SUMMARY:${icsText(summary)}`, `DESCRIPTION:${icsText(desc)}`, "TRANSP:TRANSPARENT", "END:VEVENT");
+  MONTHS.forEach((m, i) => {
+    const p = plan(m), mm = String(i + 1).padStart(2, "0"), first = `2027-${mm}-01`, ds = datesOf(m);
+    const whole = ds.filter(e => e.all).map(e => e.name);
+    const link = page ? `Full plan: ${page}#${m.month.toLowerCase()}` : "";
+    add(`mhp2027-${mm}-campaign@mhp-calendar`, ymd(first), nextDay(first), `MHP ${m.month} campaign: ${p.theme}`,
+      [`Push this month: ${p.push}.`, whole.length ? `All month: ${whole.join(", ")}.` : "", `In-store campaign: ${p.campaign}`, `Counter line: "${p.line}"`, link].filter(Boolean).join("\n"));
+    ds.filter(e => !e.all).forEach(e => {
+      const flag = e.tbc ? " (date to confirm)" : e.suggested ? " (suggested day)" : "";
+      const [title, tip] = e.name.split(": ");
+      add(`mhp2027-${ymd(e.d)}-${slug(title)}@mhp-calendar`, ymd(e.d), nextDay(e.end || e.d), `MHP: ${title}${flag}`,
+        [tip ? `Tip: ${tip}.` : "", `${m.month} campaign: ${p.theme}.`, `Source: ${e.src}`, link].filter(Boolean).join("\n"));
+    });
+  });
+  L.push("END:VCALENDAR");
+  return L.map(fold).join("\r\n") + "\r\n";
+}
+let toastTimer;
+const toast = msg => { const t = $("#toast"); t.textContent = msg; clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.textContent = ""; }, 12000); };
+$("#ics").addEventListener("click", () => {
+  const url = URL.createObjectURL(new Blob([buildICS()], { type: "text/calendar;charset=utf-8" }));
+  const a = document.createElement("a");
+  a.href = url; a.download = "MHP-2027-marketing-dates.ics";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+  const ua = navigator.userAgent;
+  const iOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  toast(iOS ? "If Safari asks, tap Download. Then tap the download arrow, tap the file and choose Add All."
+    : /Android/.test(ua) ? "Saved. Open the file from Downloads and pick your calendar app."
+    : "Saved. Open the file to add every date. For Google Calendar: Settings, then Import & export.");
+});
+
+// print
+$("#print").addEventListener("click", () => { if (dlg.open) dlg.close(); window.print(); });
+addEventListener("beforeprint", () => { if (dlg.open) dlg.close(); });
+
+// keep the year on one laptop screen
+const head = $(".top");
+const setHead = () => document.documentElement.style.setProperty("--head", head.offsetHeight + "px");
+if ("ResizeObserver" in window) new ResizeObserver(setHead).observe(head);
+setHead();
+}
+</script>
+<script>
+// ====== IMAGES: the logo and icons live here so the page stays one file. Leave these lines alone. ======
+{
+const LOGO = "data:image/png;base64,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";
+const FAVICON = "data:image/png;base64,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";
+const TOUCH_ICON = "data:image/png;base64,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";
+document.getElementById("logo").src = LOGO;
+for (const [rel, href] of [["icon", FAVICON], ["apple-touch-icon", TOUCH_ICON]]) {
+  const l = document.createElement("link");
+  l.rel = rel; l.href = href;
+  if (rel === "icon") l.type = "image/png";
+  document.head.appendChild(l);
+}
+}
+</script>
+</body>
+</html>
